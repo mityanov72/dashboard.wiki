@@ -1,2 +1,2 @@
 * [Home](../)
-* [- TODO List](../TODO)
+* [- TODO List](/TODO)
